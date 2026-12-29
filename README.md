@@ -40,11 +40,13 @@ Trabajo sobre todo en backend con **Java y Spring Boot** sobre PostgreSQL y SQL 
 | Proyecto | Qué hace | Stack |
 | :-- | :-- | :-- |
 | **[Testigos electorales](https://github.com/JXANX/formulario-plantilla)** | Sistema web en producción: carga masiva de la estructura electoral, registro de testigos, digitalización de E14 y tablero en tiempo real. | `Spring Boot 3` `Java 21` `PostgreSQL` `React` `Docker` |
-| **[SeguiApp](https://github.com/JXANX/Seguiapp)** | App Android, API y panel web. JWT, migraciones con Flyway, OpenAPI, reportes en Excel y pruebas con MockK. [Ver demo](https://seguiapp.vercel.app) | `Kotlin` `Spring Boot` `React` `TypeScript` |
+| **SeguiApp** | Control de cantidades de obra: app Android, API y panel web. Avance ponderado por valor, cortes con historial y reportes en Excel. *(repo privado)* | `Kotlin` `Spring Boot` `React` `TypeScript` |
+| **[Vainilla Chocolate](https://github.com/JXANX/panaderia)** | Sitio de una panadería artesanal, con logo animado en SVG y vidriera de productos. [Ver sitio](https://panaderia-8nh.pages.dev) | `Next.js` `TypeScript` `Tailwind` `GSAP` |
+| **[PetAdopt](https://github.com/JXANX/PetAdopt)** | API REST por capas para adopción de mascotas, con autenticación y Docker. | `Node.js` `TypeScript` `Docker` |
+| **[Mi portafolio](https://github.com/JXANX/PortafolioJXANX)** | Sitio monocromo con terminal interactiva. [Ver sitio](https://portafolio-ath.pages.dev) | `Next.js` `TypeScript` `Tailwind` `GSAP` |
+| **[Portafolio de Juan Ignacio Giorgetti](https://github.com/JXANX/portafolioignacio)** | Sitio personal para un estudiante de Abogacía, sin framework. [Ver sitio](https://portafolioignacio.pages.dev) | `HTML` `CSS` `JavaScript` `GSAP` |
 | **[StreamControl](https://portafolio-ath.pages.dev/#projects)** | App de escritorio que controla OBS Studio y Twitch en un clic. OAuth 2.0, IPC validado con Zod y credenciales cifradas. *(repo privado)* | `Electron` `React` `TypeScript` `Vitest` |
 | **ERP con microservicios** | Microservicio de inventario detrás de un API Gateway con JWT y RabbitMQ. Bajé la imagen Docker de 300 MB a 15 MB. | `Java` `Spring Boot` `RabbitMQ` `Docker` |
-| **[PetAdopt](https://github.com/JXANX/PetAdopt)** | API REST por capas para adopción de mascotas, con autenticación y Docker. | `Node.js` `TypeScript` `Docker` |
-| **[Reproductor cliente-servidor](https://github.com/JXANX/BackendProyecto)** | API en Spring Boot que sirve canciones a un cliente de escritorio en Java Swing. | `Java` `Spring Boot` `Swing` |
 
 <sub>Más proyectos, capturas y detalles en el <a href="https://portafolio-ath.pages.dev">portafolio</a>.</sub>
 
